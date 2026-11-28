@@ -15,52 +15,57 @@ image: /disgust_path.png
 ---
 
 # What is my question?
-- Previous studies indincate there is an association between racism and disgust.
+- Previous studies indicate there is an association between racism and disgust.
 - Interestingly, it's also associated with other minority groups, i.a. Jewish people and people with refugee background.
 
-  - Bieńkowski, Winiewski, Ohia-Nowak, Bilewicz, 2026
-  - Świderska, & Hansen, 2024
+  - Bieńkowski, et al., 2026
+  - Świderska & Hansen, 2024
 
 - However only certain forms of racism are associated with disgust. (i.e., traditional racism, but not modern racism)
 - Where does this association come from?
-- What is it's nature?
+- What is its nature?
 ---
 layout: default
 ---
 
 # Literature on disgust
-- An evolutionary mechanism is proposed by Schaller and Park (2021)
+- An evolutionary mechanism is proposed by Schaller and Park (2011)
 - BIS: Behavioral Immune System
 - Disgust evolved to avoid potential pathogens.
 - Therefore: we avoid human and animal remains, spoiled food, filthy animals and objects, etc.
----
-
-# Where does the link come from?
-- Why a mechanism "designed" to avoid pathogens works against other people?
-- A "false alarm" hypothesis was proposed by Park et al. (2003) as one explanation
-- Proposed explanation: People who look different, might by interpreted as possible bearers of strange diseases.
+## Where does the link come from?
+- Why a mechanism "designed" to avoid pathogens works against other people? A "false alarm" hypothesis was proposed by Park et al. (2003) as one explanation.
+- People who look different, might be interpreted as possible bearers of strange diseases.
 - Landry et al., 2022 show the effect is mediated by dehumanization of a specific group.
-- However it's not universal!
+- However, it is not universal!
 ---
 
-# Histrical origins of racism in Poland
+# Historical origins of racism in Poland
 - So: where does this link come from?
 - Historically, the idea of race in Poland is linked to two phenomena:
   - chronologically older is the serfdom system (e.g. Leszczyński, 2020)
   - more recent is the Eugenics movement (Balogun, 2025), which introduced Poland to scientific racism.
-- Justification of "pańsczyzna" was phrased in more religious terms, is referred to as "protorasizm" (e.g. Taradejna, 2024).
-  - So it's not really useful for us
+- Justification of "pańszczyzna" was phrased in more religious terms, is referred to as "protorasizm" (e.g. Taradejna, 2024).
+  - It won't explain the link in question.
 - Eugenics, on the other hand, was the introduction of contemporary scientific racism to Poland.
-- It originated from racial justification of slavery in systemic discrimination based on "race".
+- It originated from racial justification of slavery and systemic discrimination based on "race".
 ---
 
 # Eugenics and disgust (Balogun, 2025)
 - Historically, Eugenics originated from notions of traditional racism, i.e. immutable biological differences between races.
-- The defining idea of eugenics is that it associates biological race with medicalized notions of health and disease.
-- Historically, Eugenics originated from notions of traditional racism, i.e. immutable biological differences between races.
+- The defining idea of eugenics: it associates biological race with medicalized notions of health and disease.
 - It introduces a vocabulary of disease and contamination (good vs bad blood etc) and uses it to talk about people.
 - Thus constructing a link between Blackness and disease. And therefore: disgust.
-- Importantly, in Polish context, Eugenics targeted to a large extent Jewish people, and to a lesser extent Roma people.
+- Importantly, in Polish context, Eugenics targeted also Jewish and Roma people.
+- __The link is culturally constructed__
+---
+
+# OK, but how does Eugenics fit here?
+- Eugenics is a historical phenomenon, so we can't simply measure it by being a member of eugenics movement, or ask about support for it.
+- However, Balogun (2023, chapter 3) conceptualizes the lasting effect of Eugenics movement in terms of ideas and discourse.
+- DiMaggio (1997) comes to our aid: he proposes that culture be conceptualized as shared cognitive schemata.
+- Meaning that it could be tapped into on a group level, by linguistic analysis of discourse, and on individual level, by measuring the strength of associations between Blackness and disease, blood, impurity, contamination, etc.
+- It allows us to rephrase the problem in associative terms: When one thinks of Blackness, how readily does "disease" come to mind?
 ---
 
 # Theoretical model
@@ -107,13 +112,6 @@ layout: default
 </style>
 ---
 
-# OK, but how does Eugenics fit here?
-- Eugenics is a historical phenomenon, so we can't simple measure it by being a member of eugenics movement, or ask about support for it.
-- However, Balogun (2025, chapter 3) conceptualizes the effect of Eugenics movement in contemporary in terms of ideas and discourse.
-- Meaning that it could be tapped into on a group level, by linguistic analysis of discourse, and on individual level, by measuring the strength of associations between Blackness and disease, blood, impurity, contamination, etc.
-- This brings us to the key problem:
----
-
 # Interdisciplinary study:
 - The proposed model is interdisciplinary: it combines perspectives and concepts from psychology, history and linguistics.
 - It requires cooperation between researchers representing different disciplines, and...
@@ -125,5 +123,12 @@ layout: default
 - Measuring trait disgust and traditional anti-Black racism is straightforward.
 - The first idea I had: use a procedure with priming and reaction times.
 - But this combined with moderation model, inflates the number of participants we need for reasonable statistical power.
-- To rephrase the problem in associative terms: When one thinks of Blackness, how readily does "disease" come to mind?
 ---
+
+# Thank you for listetning!
+## And now: questions
+- How to deal with measurement of associations between Blackness and disease?
+- How to best approach the international cooperation thing in grant proposal?
+- How to best approach the interdisciplinary aspect in grant proposal and in publishing?
+- What about the possible relationship between disgust sensitivity and responsiveness to eugenics discourse?
+  - An alternative mediation model?
