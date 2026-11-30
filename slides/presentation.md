@@ -128,6 +128,11 @@ layout: default
 # Thank you for listetning!
 ## And now: questions
 - How to deal with measurement of associations between Blackness and disease?
+  - Lexical Decision Task? Implicit Association Test? Something else?
+- Important one: what about outcome variables?
+  - Social distance? Support for discrimination?
+  - Traditional racism is strongly convergent conceptually with Eugenics ideology.
+  - Perhaps something compound?
 - How to best approach the international cooperation thing in grant proposal?
 - How to best approach the interdisciplinary aspect in grant proposal and in publishing?
 - What about the possible relationship between disgust sensitivity and responsiveness to eugenics discourse?
