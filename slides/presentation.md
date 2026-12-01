@@ -90,7 +90,7 @@ layout: default
     <div class="box">Trait Disgust (sensitivity)</div>
   </foreignObject>
   <foreignObject x="420" y="170" width="170" height="80">
-    <div class="box">Traditional Anti-Black Prejudice</div>
+    <div class="box">Anti-Black Prejudice</div>
   </foreignObject>
   <foreignObject x="215" y="10"  width="170" height="80">
     <div class="box">Eugenics</div>
