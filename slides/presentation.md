@@ -6,7 +6,6 @@ fonts:
   heading: "Fira Sans"
   text: "Fira Sans"
 ---
-
 # Eugenics - Disgust - Racism
 ## Maciek Bieńkowski
 ---
@@ -48,11 +47,12 @@ layout: default
 - Justification of "pańszczyzna" was phrased in more religious terms, is referred to as "protorasizm" (e.g. Taradejna, 2024).
   - It won't explain the link in question.
 - Eugenics, on the other hand, was the introduction of contemporary scientific racism to Poland.
-- It originated from racial justification of slavery and systemic discrimination based on "race".
+- Scientific racism originated as a justification of slavery and systemic discrimination based on "race".
 ---
 
 # Eugenics and disgust (Balogun, 2025)
 - Historically, Eugenics originated from notions of traditional racism, i.e. immutable biological differences between races.
+- And an early understanding of evolutionary mechanisms.
 - The defining idea of eugenics: it associates biological race with medicalized notions of health and disease.
 - It introduces a vocabulary of disease and contamination (good vs bad blood etc) and uses it to talk about people.
 - Thus constructing a link between Blackness and disease. And therefore: disgust.
@@ -120,7 +120,7 @@ layout: default
 
 # But let's focus on the psychological aspect.
 ## Key problem: Measuring, on individual level, to what extent one's thinking is influenced by Eugenics discourse.
-- Measuring trait disgust and traditional anti-Black racism is straightforward.
+- Measuring trait disgust is straightforward.
 - The first idea I had: use a procedure with priming and reaction times.
 - But this combined with moderation model, inflates the number of participants we need for reasonable statistical power.
 ---
